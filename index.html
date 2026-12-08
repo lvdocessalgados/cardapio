@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>L.V Doces &amp; Salgados Artesanais — Cardápio Digital</title>
+  <style>
+    :root {
+      --bg-cream: #faf6f0;
+      --card-bg: #ffffff;
+      --brown-dark: #2c1810;
+      --brown-mid: #5a3825;
+      --gold: #c59b48;
+      --gold-soft: #f3e8cf;
+      --text-muted: #6e584b;
+      --border-light: #eadfce;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--brown-dark);
+      line-height: 1.45;
+      padding-bottom: 48px;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--brown-dark) 0%, var(--brown-mid) 100%);
+      color: #fff8eb;
+      text-align: center;
+      padding: 36px 20px 28px;
+      border-bottom: 4px solid var(--gold);
+    }
+
+    header h1 {
+      font-size: 1.65rem;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      margin-bottom: 6px;
+    }
+
+    header p {
+      font-size: 0.95rem;
+      color: var(--gold-soft);
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 24px 16px;
+    }
+
+    .category-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--brown-mid);
+      margin: 24px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--gold);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .category-title:first-child {
+      margin-top: 4px;
+    }
+
+    .item-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+      box-shadow: 0 2px 8px rgba(44, 24, 16, 0.04);
+    }
+
+    .item-info {
+      flex: 1;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: var(--gold-soft);
+      color: var(--brown-dark);
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+      border: 1px solid rgba(197, 155, 72, 0.45);
+    }
+
+    .item-name {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--brown-dark);
+      margin-bottom: 4px;
+    }
+
+    .item-desc {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .item-price {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--brown-mid);
+      white-space: nowrap;
+      background: var(--bg-cream);
+      padding: 6px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border-light);
+    }
+
+    .cta-box {
+      margin-top: 28px;
+      background: var(--brown-dark);
+      color: #fff8eb;
+      border-radius: 14px;
+      padding: 20px;
+      text-align: center;
+      border: 1px solid var(--gold);
+    }
+
+    .cta-box p {
+      font-size: 0.92rem;
+      color: var(--gold-soft);
+      margin-bottom: 14px;
+    }
+
+    .btn-whats {
+      display: inline-block;
+      background-color: var(--gold);
+      color: var(--brown-dark);
+      font-weight: 700;
+      text-decoration: none;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 28px;
+      padding: 0 16px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>L.V Doces &amp; Salgados Artesanais</h1>
+    <p>Feitos com carinho, ingredientes selecionados e sabor artesanal</p>
+  </header>
+
+  <main class="container">
+    <h2 class="category-title">✨ Mais Pedidos</h2>
+
+    <article class="item-card">
+      <div class="item-info">
+        <span class="badge">O mais pedido</span>
+        <div class="item-name">Copão da Felicidade de Oreo</div>
+        <p class="item-desc">Camadas cremosas combinadas com biscoito Oreo triturado e finalização especial.</p>
+      </div>
+      <div class="item-price">R$ 26,90</div>
+    </article>
+
+    <article class="item-card">
+      <div class="item-info">
+        <span class="badge">O mais pedido</span>
+        <div class="item-name">Copo da Felicidade Ouro Branco</div>
+        <p class="item-desc">Camadas irresistíveis com chocolate branco, recheio cremoso e toque de Ouro Branco.</p>
+      </div>
+      <div class="item-price">R$ 19,90</div>
+    </article>
+
+    <article class="item-card">
+      <div class="item-info">
+        <span class="badge">O mais pedido</span>
+        <div class="item-name">Copo Felicidade Banoffe</div>
+        <p class="item-desc">Deliciosa combinação de doce de leite cremoso, banana, creme e toque de canela.</p>
+      </div>
+      <div class="item-price">R$ 27,90</div>
+    </article>
+
+    <h2 class="category-title">🥧 Empadões Artesanais</h2>
+
+    <article class="item-card">
+      <div class="item-info">
+        <div class="item-name">Empadão de Camarão Cremoso</div>
+        <p class="item-desc">Massa artesanal que derrete na boca com recheio bem temperado e cremoso de camarão.</p>
+      </div>
+      <div class="item-price">R$ 21,90</div>
+    </article>
+
+    <article class="item-card">
+      <div class="item-info">
+        <div class="item-name">Empadão de Costela</div>
+        <p class="item-desc">Massa artesanal leve e macia recheada com costela desfiada suculenta e bem temperada.</p>
+      </div>
+      <div class="item-price">R$ 21,90</div>
+    </article>
+
+    <article class="item-card">
+      <div class="item-info">
+        <div class="item-name">Empadão de Frango C/ Catupiry</div>
+        <p class="item-desc">Massa artesanal macia com frango desfiado temperado e cremosidade do Catupiry.</p>
+      </div>
+      <div class="item-price">R$ 17,90</div>
+    </article>
+
+    <h2 class="category-title">🍪 Cookies Artesanais</h2>
+
+    <article class="item-card">
+      <div class="item-info">
+        <div class="item-name">Cookie de Nutella &amp; Chocolate Nobre</div>
+        <p class="item-desc">Cookie artesanal macio por dentro e levemente dourado, com chocolate nobre e recheio de Nutella.</p>
+      </div>
+      <div class="item-price">R$ 15,90</div>
+    </article>
+
+    <h2 class="category-title">🥤 Bebidas</h2>
+
+    <article class="item-card">
+      <div class="item-info">
+        <div class="item-name">Coca-cola 350ml</div>
+        <p class="item-desc">Lata 350ml para acompanhar o seu pedido.</p>
+      </div>
+      <div class="item-price">R$ 6,90</div>
+    </article>
+
+    <div class="cta-box">
+      <p>Quer fazer sua encomenda ou tirar alguma dúvida?</p>
+      <a class="btn-whats" href="https://wa.me/5521999999999" target="_blank" rel="noopener noreferrer">
+        Pedir pelo WhatsApp
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    L.V Doces &amp; Salgados Artesanais • Cardápio Digital
+  </footer>
+</body>
+</html>
