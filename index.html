@@ -3,17 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>L.V Doces &amp; Salgados Artesanais — Cardápio Digital</title>
+  <title>L.V Doces &amp; Salgados Artesanais — Cardápio</title>
   <style>
     :root {
-      --bg-cream: #faf6f0;
-      --card-bg: #ffffff;
-      --brown-dark: #2c1810;
-      --brown-mid: #5a3825;
-      --gold: #c59b48;
-      --gold-soft: #f3e8cf;
-      --text-muted: #6e584b;
-      --border-light: #eadfce;
+      --bg-cream: #faf5ee;
+      --card-bg: #fffdf9;
+      --brown-dark: #3b2314;
+      --brown-mid: #6b4226;
+      --gold: #c59b43;
+      --gold-light: #f3e6c8;
+      --text-main: #2d1b10;
+      --text-muted: #7a5c47;
+      --border-soft: #eadcc4;
     }
 
     * {
@@ -25,47 +26,42 @@
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background-color: var(--bg-cream);
-      color: var(--brown-dark);
+      color: var(--text-main);
       line-height: 1.45;
-      padding-bottom: 48px;
+      padding-bottom: 40px;
     }
 
-    header {
-      background: linear-gradient(135deg, var(--brown-dark) 0%, var(--brown-mid) 100%);
-      color: #fff8eb;
+    .hero {
+      background: linear-gradient(135deg, var(--brown-dark), var(--brown-mid));
+      color: #fffdf9;
+      padding: 28px 18px 24px;
       text-align: center;
-      padding: 36px 20px 28px;
-      border-bottom: 4px solid var(--gold);
+      border-bottom: 3px solid var(--gold);
     }
 
-    header h1 {
-      font-size: 1.65rem;
-      font-weight: 700;
+    .hero h1 {
+      font-size: 1.55rem;
       letter-spacing: 0.3px;
       margin-bottom: 6px;
     }
 
-    header p {
+    .hero p {
       font-size: 0.95rem;
-      color: var(--gold-soft);
+      color: var(--gold-light);
     }
 
     .container {
-      max-width: 680px;
+      max-width: 640px;
       margin: 0 auto;
-      padding: 24px 16px;
+      padding: 18px 14px;
     }
 
     .category-title {
       font-size: 1.15rem;
-      font-weight: 700;
-      color: var(--brown-mid);
-      margin: 24px 0 12px;
+      color: var(--brown-dark);
+      margin: 22px 0 12px;
       padding-bottom: 6px;
-      border-bottom: 2px solid var(--gold);
-      display: flex;
-      align-items: center;
-      gap: 8px;
+      border-bottom: 2px solid var(--gold-light);
     }
 
     .category-title:first-child {
@@ -73,84 +69,62 @@
     }
 
     .item-card {
-      background: var(--card-bg);
-      border: 1px solid var(--border-light);
-      border-radius: 12px;
-      padding: 16px;
-      margin-bottom: 12px;
       display: flex;
-      justify-content: space-between;
       align-items: flex-start;
-      gap: 14px;
-      box-shadow: 0 2px 8px rgba(44, 24, 16, 0.04);
+      gap: 12px;
+      background: var(--card-bg);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      padding: 12px;
+      margin-bottom: 12px;
+      box-shadow: 0 2px 8px rgba(59, 35, 20, 0.05);
+    }
+
+    .item-img {
+      width: 84px;
+      height: 84px;
+      object-fit: cover;
+      border-radius: 10px;
+      flex-shrink: 0;
+      border: 1px solid var(--border-soft);
+      background-color: var(--gold-light);
     }
 
     .item-info {
       flex: 1;
+      min-width: 0;
     }
 
     .badge {
       display: inline-block;
-      background-color: var(--gold-soft);
+      background-color: var(--gold-light);
       color: var(--brown-dark);
       font-size: 0.72rem;
       font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.4px;
-      padding: 3px 8px;
+      padding: 2px 8px;
       border-radius: 999px;
-      margin-bottom: 6px;
-      border: 1px solid rgba(197, 155, 72, 0.45);
+      margin-bottom: 4px;
+      border: 1px solid var(--gold);
     }
 
     .item-name {
-      font-size: 1.02rem;
+      font-size: 1rem;
       font-weight: 700;
       color: var(--brown-dark);
-      margin-bottom: 4px;
+      margin-bottom: 3px;
     }
 
     .item-desc {
-      font-size: 0.88rem;
+      font-size: 0.85rem;
       color: var(--text-muted);
     }
 
     .item-price {
-      font-size: 1.05rem;
+      font-size: 0.95rem;
       font-weight: 700;
       color: var(--brown-mid);
       white-space: nowrap;
-      background: var(--bg-cream);
-      padding: 6px 10px;
-      border-radius: 8px;
-      border: 1px solid var(--border-light);
-    }
-
-    .cta-box {
-      margin-top: 28px;
-      background: var(--brown-dark);
-      color: #fff8eb;
-      border-radius: 14px;
-      padding: 20px;
-      text-align: center;
-      border: 1px solid var(--gold);
-    }
-
-    .cta-box p {
-      font-size: 0.92rem;
-      color: var(--gold-soft);
-      margin-bottom: 14px;
-    }
-
-    .btn-whats {
-      display: inline-block;
-      background-color: var(--gold);
-      color: var(--brown-dark);
-      font-weight: 700;
-      text-decoration: none;
-      padding: 12px 22px;
-      border-radius: 10px;
-      font-size: 0.95rem;
+      padding-top: 2px;
     }
 
     footer {
@@ -163,97 +137,94 @@
   </style>
 </head>
 <body>
-  <header>
+  <header class="hero">
     <h1>L.V Doces &amp; Salgados Artesanais</h1>
-    <p>Feitos com carinho, ingredientes selecionados e sabor artesanal</p>
+    <p>Feito com carinho, ingredientes selecionados e sabor artesanal</p>
   </header>
 
   <main class="container">
-    <h2 class="category-title">✨ Mais Pedidos</h2>
+    <h2 class="category-title">✨ Copos da Felicidade</h2>
 
     <article class="item-card">
+      <img class="item-img" src="oreo.jpg" alt="Copão da Felicidade de Oreo" />
       <div class="item-info">
-        <span class="badge">O mais pedido</span>   
+        <span class="badge">Mais pedido</span>
         <div class="item-name">Copão da Felicidade de Oreo</div>
-        <p class="item-desc">Camadas cremosas combinadas com biscoito Oreo triturado e finalização especial.</p>
+        <p class="item-desc">Camadas cremosas combinadas com biscoito Oreo e finalização especial.</p>
       </div>
       <div class="item-price">R$ 26,90</div>
     </article>
 
     <article class="item-card">
+      <img class="item-img" src="ouro-branco.jpg" alt="Copo da Felicidade Ouro Branco" />
       <div class="item-info">
-        <span class="badge">O mais pedido</span>
         <div class="item-name">Copo da Felicidade Ouro Branco</div>
-        <p class="item-desc">Camadas irresistíveis com chocolate branco, recheio cremoso e toque de Ouro Branco.</p>
+        <p class="item-desc">Camadas cremosas com chocolate branco e bombom Ouro Branco.</p>
       </div>
       <div class="item-price">R$ 19,90</div>
     </article>
 
     <article class="item-card">
+      <img class="item-img" src="banoffe.jpg" alt="Copo da Felicidade Banoffe" />
       <div class="item-info">
-        <span class="badge">O mais pedido</span>
-        <div class="item-name">Copo Felicidade Banoffe</div>
-        <p class="item-desc">Deliciosa combinação de doce de leite cremoso, banana, creme e toque de canela.</p>
+        <div class="item-name">Copo da Felicidade Banoffe</div>
+        <p class="item-desc">Banana caramelizada, doce de leite cremoso e toque de canela.</p>
       </div>
-      <div class="item-price">R$ 27,90</div>
+      <div class="item-price">R$ 19,90</div>
     </article>
 
-    <h2 class="category-title">🥧 Empadões Artesanais</h2>
+    <h2 class="category-title">🥧 Empadões Artesanais (220 ml)</h2>
 
     <article class="item-card">
+      <img class="item-img" src="camarao.jpg" alt="Empadão de Camarão Cremoso" />
       <div class="item-info">
         <div class="item-name">Empadão de Camarão Cremoso</div>
-        <p class="item-desc">Massa artesanal que derrete na boca com recheio bem temperado e cremoso de camarão.</p>
+        <p class="item-desc">Massa artesanal que derrete na boca com recheio cremoso de camarão.</p>
       </div>
-      <div class="item-price">R$ 21,90</div>
+      <div class="item-price">R$ 18,00</div>
     </article>
 
     <article class="item-card">
+      <img class="item-img" src="costela.jpg" alt="Empadão de Costela" />
       <div class="item-info">
         <div class="item-name">Empadão de Costela</div>
-        <p class="item-desc">Massa artesanal leve e macia recheada com costela desfiada suculenta e bem temperada.</p>
+        <p class="item-desc">Massa artesanal dourada com recheio suculento e bem temperado de costela.</p>
       </div>
-      <div class="item-price">R$ 21,90</div>
+      <div class="item-price">R$ 16,00</div>
     </article>
 
     <article class="item-card">
+      <img class="item-img" src="frango-catupiry.jpg" alt="Empadão de Frango com Catupiry" />
       <div class="item-info">
-        <div class="item-name">Empadão de Frango C/ Catupiry</div>
-        <p class="item-desc">Massa artesanal macia com frango desfiado temperado e cremosidade do Catupiry.</p>
+        <div class="item-name">Empadão de Frango com Catupiry</div>
+        <p class="item-desc">Massa artesanal leve com frango desfiado temperado e requeijão cremoso.</p>
       </div>
-      <div class="item-price">R$ 17,90</div>
+      <div class="item-price">R$ 15,00</div>
     </article>
 
-    <h2 class="category-title">🍪 Cookies Artesanais</h2>
+    <h2 class="category-title">🍪 Cookies e Bebidas</h2>
 
     <article class="item-card">
+      <img class="item-img" src="cookie-nutella.jpg" alt="Cookie de Nutella" />
       <div class="item-info">
-        <div class="item-name">Cookie de Nutella &amp; Chocolate Nobre</div>
-        <p class="item-desc">Cookie artesanal macio por dentro e levemente dourado, com chocolate nobre e recheio de Nutella.</p>
+        <div class="item-name">Cookie de Nutella</div>
+        <p class="item-desc">Cookie artesanal macio por dentro com recheio generoso de Nutella.</p>
       </div>
-      <div class="item-price">R$ 15,90</div>
+      <div class="item-price">R$ 12,00</div>
     </article>
-
-    <h2 class="category-title">🥤 Bebidas</h2>
 
     <article class="item-card">
+      <img class="item-img" src="coca-cola.jpg" alt="Coca-Cola Lata 350ml" />
       <div class="item-info">
-        <div class="item-name">Coca-cola 350ml</div>
-        <p class="item-desc">Lata 350ml para acompanhar o seu pedido.</p>
+        <div class="item-name">Coca-Cola Lata 350ml</div>
+        <p class="item-desc">Refrigerante gelado 350ml para acompanhar seu pedido.</p>
       </div>
-      <div class="item-price">R$ 6,90</div>
+      <div class="item-price">R$ 6,00</div>
     </article>
-
-    <div class="cta-box">
-      <p>Quer fazer sua encomenda ou tirar alguma dúvida?</p>
-      <a class="btn-whats" href="https://wa.me/5521999999999" target="_blank" rel="noopener noreferrer">
-        Pedir pelo WhatsApp
-      </a>
-    </div>
   </main>
 
   <footer>
-    L.V Doces &amp; Salgados Artesanais • Cardápio Digital
+    L.V Doces &amp; Salgados Artesanais — Cardápio Digital
   </footer>
 </body>
 </html>
